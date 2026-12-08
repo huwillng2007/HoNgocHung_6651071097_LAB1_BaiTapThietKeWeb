@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" width="260" height="56" role="img" aria-label="An Nhiên Trà &amp; Đặc Sản">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ab83d"/>
+      <stop offset="100%" stop-color="#4e7a27"/>
+    </linearGradient>
+    <linearGradient id="cupGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c4a1e"/>
+      <stop offset="100%" stop-color="#1b2f13"/>
+    </linearGradient>
+  </defs>
+  <!-- Biểu tượng lá trà & chén trà -->
+  <circle cx="28" cy="28" r="24" fill="#f3f7ec" stroke="#7fad39" stroke-width="1.5"/>
+  <path d="M17 31 C17 20, 29 14, 38 14 C38 25, 31 35, 19 35 Z" fill="url(#leafGrad)"/>
+  <path d="M18 33 C24 27, 30 22, 36 16" fill="none" stroke="#f7faf2" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M15 36 Q28 45 41 36 Z" fill="url(#cupGrad)"/>
+  <path d="M25 11 Q26 8 24 6 M31 12 Q33 9 31 7" fill="none" stroke="#8ab83d" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- Tên thương hiệu -->
+  <text x="62" y="27" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#1c2c16" letter-spacing="0.4">An Nhiên</text>
+  <text x="63" y="43" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6d992c" letter-spacing="1.6">TRÀ &amp; ĐẶC SẢN VIỆT</text>
+</svg>

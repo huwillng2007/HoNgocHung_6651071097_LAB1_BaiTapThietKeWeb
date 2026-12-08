@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An Nhiên Trà & Đặc Sản - Trà cổ thụ, trà thảo mộc, đồ uống thủ công và đặc sản vùng miền Việt Nam.">
+  <title>An Nhiên Trà &amp; Đặc Sản | Trang chủ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <!-- Menu trượt cho thiết bị di động -->
+  <div class="humberger__menu__overlay"></div>
+  <aside class="humberger__menu__wrapper" aria-label="Menu di động">
+    <div class="mobile-drawer-head">
+      <a href="index.html"><img src="Images/brand/logo.svg" alt="An Nhiên Trà &amp; Đặc Sản" style="height:40px;"></a>
+      <button type="button" class="mobile-drawer-close" aria-label="Đóng menu">&times;</button>
+    </div>
+    <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; padding:10px 12px; background:var(--bg-soft); border-radius:8px;">
+      <a href="cart.html" style="font-weight:700;">🛒 Giỏ hàng (<span class="js-cart-count">0</span>)</a>
+      <strong class="js-cart-total">0đ</strong>
+    </div>
+    <div style="margin-bottom:16px;">
+      <button type="button" class="sound-toggle-btn js-ambient-toggle" style="width:100%; justify-content:center; padding:8px;">
+        <span>🎵</span><span class="js-ambient-label">Nhạc nền: Tắt</span>
+      </button>
+    </div>
+    <nav>
+      <ul class="mobile-menu-list">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="shop.html">Cửa hàng</a></li>
+        <li>
+          <a href="product-details.html">Chi tiết sản phẩm</a>
+          <ul class="mobile-submenu">
+            <li><a href="cart.html">Giỏ hàng</a></li>
+            <li><a href="checkout.html">Thanh toán</a></li>
+            <li><a href="blog-details.html">Chi tiết bài viết</a></li>
+          </ul>
+        </li>
+        <li><a href="blog.html">Blog trà đạo</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+      </ul>
+    </nav>
+    <div style="margin-top:20px; font-size:13px; color:var(--ink-muted);">
+      <p style="margin-bottom:6px;">✉ xinchao@annhientra.vn</p>
+      <p style="margin:0;">🚚 Miễn phí giao hàng đơn từ 500.000đ</p>
+    </div>
+  </aside>
+
+  <!-- Phần đầu trang (Header) -->
+  <header class="header">
+    <div class="header__top">
+      <div class="container header__top-inner">
+        <div class="header__top__left">
+          <ul>
+            <li>✉ xinchao@annhientra.vn</li>
+            <li>Miễn phí giao hàng toàn quốc đơn từ 500.000đ</li>
+          </ul>
+        </div>
+        <div class="header__top__right">
+          <button type="button" class="sound-toggle-btn js-ambient-toggle" title="Bật/tắt nhạc nền thư giãn">
+            <span>🎵</span><span class="js-ambient-label">Nhạc nền: Tắt</span>
+          </button>
+          <div class="header__top__social">
+            <a href="contact.html" aria-label="Facebook">FB</a>
+            <a href="contact.html" aria-label="Instagram">IG</a>
+            <a href="blog.html" aria-label="Tạp chí">Blog</a>
+          </div>
+          <a href="checkout.html" style="font-weight:600;">Tra cứu đơn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container header__main">
+      <a class="header__logo" href="index.html">
+        <img src="Images/brand/logo.svg" alt="An Nhiên Trà &amp; Đặc Sản">
+      </a>
+
+      <nav class="header__menu" aria-label="Điều hướng chính">
+        <ul>
+          <li class="active"><a href="index.html">Trang chủ</a></li>
+          <li><a href="shop.html">Cửa hàng</a></li>
+          <li>
+            <a href="product-details.html">Trang khác ▾</a>
+            <ul class="header__menu__dropdown">
+              <li><a href="product-details.html">Chi tiết sản phẩm</a></li>
+              <li><a href="cart.html">Giỏ hàng</a></li>
+              <li><a href="checkout.html">Thanh toán</a></li>
+              <li><a href="blog-details.html">Chi tiết bài viết</a></li>
+            </ul>
+          </li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__cart">
+        <ul>
+          <li>
+            <a href="shop.html" title="Sản phẩm yêu thích">
+              ♥ <span class="cart-badge js-wishlist-count">0</span>
+            </a>
+          </li>
+          <li>
+            <a href="cart.html" title="Giỏ hàng của bạn">
+              🛒 <span class="cart-badge js-cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+        <div class="header__cart__price">Giỏ: <strong class="js-cart-total">0đ</strong></div>
+      </div>
+
+      <button type="button" class="humberger__open" aria-label="Mở menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Khu vực Hero + Danh mục + Tìm kiếm -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__categories is-open">
+        <div class="hero__categories__all">
+          <div class="hero__categories__all-left">
+            <span>☰</span>
+            <span>Danh mục sản phẩm</span>
+          </div>
+          <span>▾</span>
+        </div>
+        <ul>
+          <li><a href="shop.html?cat=tra-co-thu">Trà Shan Tuyết &amp; Ô Long <span>›</span></a></li>
+          <li><a href="shop.html?cat=tra-thao-moc">Trà Thảo Mộc &amp; Trà Hoa <span>›</span></a></li>
+          <li><a href="shop.html?cat=do-uong-thu-cong">Đồ Uống Thủ Công <span>›</span></a></li>
+          <li><a href="shop.html?cat=dac-san-vung-mien">Đặc Sản Vùng Miền <span>›</span></a></li>
+          <li><a href="shop.html?cat=qua-tang">Hộp Quà Biếu Nghệ Nhân <span>›</span></a></li>
+          <li><a href="shop.html?q=Mật ong">Mật Ong Cao Nguyên <span>›</span></a></li>
+          <li><a href="shop.html?q=Kombucha">Kombucha Lên Men <span>›</span></a></li>
+          <li><a href="shop.html?q=Sen">Trà Sen Hồ Tây <span>›</span></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="hero__search">
+          <form class="hero__search__form js-hero-search-form">
+            <select class="hero__search__categories" aria-label="Chọn danh mục">
+              <option value="">Tất cả danh mục</option>
+              <option value="tra-co-thu">Trà Cổ Thụ &amp; Ô Long</option>
+              <option value="tra-thao-moc">Trà Thảo Mộc</option>
+              <option value="do-uong-thu-cong">Đồ Uống Thủ Công</option>
+              <option value="dac-san-vung-mien">Đặc Sản Vùng Miền</option>
+              <option value="qua-tang">Quà Tặng</option>
+            </select>
+            <input type="text" placeholder="Bạn đang tìm trà Shan Tuyết, trà sen hay mật ong?">
+            <button type="submit" class="site-btn">Tìm kiếm</button>
+          </form>
+
+          <div class="hero__search__phone">
+            <div class="hero__search__phone__icon">📞</div>
+            <div class="hero__search__phone__text">
+              <h5>1900 6868 89</h5>
+              <span>Tư vấn 08:00 - 21:30</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__banner" style="background-image: url('Images/banners/hero-banner.jpg');">
+          <div class="hero__text">
+            <span class="hero__kicker">TINH HOA TRÀ VIỆT 100% TỰ NHIÊN</span>
+            <h1>An Nhiên Từng Chén Trà &amp; Đặc Sản Bản Địa</h1>
+            <p>Tuyển chọn búp trà cổ thụ Tây Bắc, thảo mộc hữu cơ Đà Lạt cùng thức uống ủ thủ công giao tận tay trong 24–48 giờ.</p>
+            <a href="shop.html" class="primary-btn">Khám phá ngay</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Danh mục nổi bật (Slider) -->
+  <section class="categories">
+    <div class="container">
+      <div class="carousel-wrap">
+        <button type="button" class="carousel-arrow carousel-arrow--prev" id="cat-prev-btn" aria-label="Trước">‹</button>
+        <div class="categories__track" id="home-categories-track"></div>
+        <button type="button" class="carousel-arrow carousel-arrow--next" id="cat-next-btn" aria-label="Sau">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sản phẩm nổi bật có bộ lọc -->
+  <section class="spad">
+    <div class="container">
+      <div class="section-title">
+        <h2>Sản Phẩm Nổi Bật</h2>
+        <p class="section-subtitle">Chọn lọc từ những vùng nguyên liệu trứ danh Bắc – Trung – Nam, giữ nguyên hương vị mộc mạc thuần khiết.</p>
+      </div>
+
+      <div class="featured__controls">
+        <button type="button" class="filter-tab active" data-filter="*">Tất cả</button>
+        <button type="button" class="filter-tab" data-filter="tra-co-thu">Trà cổ thụ &amp; Ô Long</button>
+        <button type="button" class="filter-tab" data-filter="tra-thao-moc">Trà thảo mộc</button>
+        <button type="button" class="filter-tab" data-filter="do-uong-thu-cong">Đồ uống thủ công</button>
+        <button type="button" class="filter-tab" data-filter="dac-san-vung-mien">Đặc sản vùng miền</button>
+        <button type="button" class="filter-tab" data-filter="qua-tang">Quà tặng</button>
+      </div>
+
+      <div class="product-grid" id="home-featured-grid"></div>
+    </div>
+  </section>
+
+  <!-- Banner đôi quảng cáo -->
+  <section class="banner-pair">
+    <div class="container banner-pair__grid">
+      <div class="promo-banner">
+        <img src="Images/banners/banner-1.jpg" alt="Bộ quà tặng trà An Nhiên">
+        <div class="promo-banner__content">
+          <span>Quà Biếu Tinh Tế</span>
+          <h3>Hộp Quà Sum Vầy 3 Miền</h3>
+          <p>Ưu đãi giảm 15% kèm thiệp viết tay nghệ thuật cho doanh nghiệp &amp; gia đình.</p>
+          <a href="product-details.html?id=p12" class="site-btn">Xem bộ quà</a>
+        </div>
+      </div>
+
+      <div class="promo-banner">
+        <img src="Images/banners/kombucha_va_tac_mat_ong.webp" alt="Đồ uống thủ công giải nhiệt">
+        <div class="promo-banner__content">
+          <span>Ủ Lạnh Tự Nhiên</span>
+          <h3>Kombucha &amp; Tắc Mật Ong</h3>
+          <p>Thức uống thanh mát giàu lợi khuẩn, không chất bảo quản, ủ mẻ mới mỗi tuần.</p>
+          <a href="shop.html?cat=do-uong-thu-cong" class="site-btn">Đặt ngay</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 cột: Sản phẩm mới / Đánh giá cao / Bán chạy nhất -->
+  <section class="spad">
+    <div class="container showcase-3col__grid">
+      <div>
+        <div class="showcase-col__head">
+          <h4>Sản Phẩm Mới</h4>
+          <div class="mini-nav">
+            <button type="button" id="new-prev" aria-label="Trang trước">‹</button>
+            <button type="button" id="new-next" aria-label="Trang sau">›</button>
+          </div>
+        </div>
+        <div class="mini-product-list" id="showcase-new"></div>
+      </div>
+
+      <div>
+        <div class="showcase-col__head">
+          <h4>Đánh Giá Cao</h4>
+          <div class="mini-nav">
+            <button type="button" id="top-prev" aria-label="Trang trước">‹</button>
+            <button type="button" id="top-next" aria-label="Trang sau">›</button>
+          </div>
+        </div>
+        <div class="mini-product-list" id="showcase-top"></div>
+      </div>
+
+      <div>
+        <div class="showcase-col__head">
+          <h4>Bán Chạy Nhất</h4>
+          <div class="mini-nav">
+            <button type="button" id="best-prev" aria-label="Trang trước">‹</button>
+            <button type="button" id="best-next" aria-label="Trang sau">›</button>
+          </div>
+        </div>
+        <div class="mini-product-list" id="showcase-best"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Khối Video giới thiệu thương hiệu & Âm thanh trà đạo -->
+  <section class="story-media spad">
+    <div class="container story-media__grid">
+      <div class="video-frame">
+        <video controls preload="metadata" poster="Images/banners/hero-banner.jpg">
+          <source src="Videos/an-nhien-brand-story.mp4" type="video/mp4">
+          Trình duyệt của bạn không hỗ trợ phát video HTML5.
+        </video>
+      </div>
+
+      <div>
+        <span class="hero__kicker">CÂU CHUYỆN THƯƠNG HIỆU</span>
+        <h2 style="font-family:var(--font-serif); font-size:30px; margin-bottom:14px;">Từ Rừng Chè Cổ Thụ Đến Bàn Trà An Nhiên</h2>
+        <p>Chúng tôi đồng hành trực tiếp cùng các hộ nông dân và nghệ nhân sao trà tại Tà Xùa, Tây Hồ, Cầu Đất và U Minh để gìn giữ phương pháp chế biến thủ công sạch lành.</p>
+        <a href="blog.html" class="primary-btn">Đọc hành trình của chúng tôi</a>
+
+        <div class="audio-card">
+          <div class="audio-card__head">
+            <span class="audio-card__title">🎵 Âm thanh không gian Trà Đạo An Nhiên</span>
+            <button type="button" class="sound-toggle-btn js-ambient-toggle">
+              <span class="js-ambient-label">Nhạc nền: Tắt</span>
+            </button>
+          </div>
+          <audio controls loop preload="none">
+            <source src="Sounds/tea-garden-ambient.mp3" type="audio/mpeg">
+            Trình duyệt của bạn không hỗ trợ trình phát âm thanh MP3.
+          </audio>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Khu vực Blog -->
+  <section class="spad">
+    <div class="container">
+      <div class="section-title">
+        <h2>Góc Chia Sẻ &amp; Trà Đạo</h2>
+        <p class="section-subtitle">Bí quyết hãm trà chuẩn vị, công thức đồ uống thanh mát và câu chuyện đặc sản địa phương.</p>
+      </div>
+      <div class="blog-grid" id="home-blog-grid"></div>
+    </div>
+  </section>
+
+  <!-- Chân trang (Footer) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <img src="Images/brand/logo.svg" alt="An Nhiên Trà &amp; Đặc Sản">
+          <ul>
+            <li><strong>Địa chỉ:</strong> Số 28 Phố Tràng Tiền, Hoàn Kiếm, Hà Nội </li>
+            <li><strong>Chi nhánh Đà Lạt:</strong> Số 14 Trần Phú, Phường 4, TP. Đà Lạt</li>
+            <li><strong>Hotline:</strong> 1900 6868 89</li>
+            <li><strong>Email:</strong> xinchao@annhientra.vn</li>
+          </ul>
+        </div>
+
+        <div class="footer__widget">
+          <h6>Liên Kết Nhanh</h6>
+          <div class="footer__links-cols">
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="shop.html">Cửa hàng sản phẩm</a></li>
+              <li><a href="product-details.html">Chi tiết sản phẩm</a></li>
+              <li><a href="cart.html">Giỏ hàng của bạn</a></li>
+            </ul>
+            <ul>
+              <li><a href="checkout.html">Thanh toán đơn hàng</a></li>
+              <li><a href="blog.html">Blog văn hóa trà</a></li>
+              <li><a href="blog-details.html">Bài viết nổi bật</a></li>
+              <li><a href="contact.html">Liên hệ &amp; Bản đồ</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__widget">
+          <h6>Nhận Tin Ưu Đãi Mới</h6>
+          <p style="font-size:14px;">Đăng ký để nhận mã giảm giá 10% cho đơn đầu tiên và lịch thu hái trà vụ mới.</p>
+          <form class="newsletter-form js-newsletter-form">
+            <input type="email" placeholder="Nhập email của bạn..." required>
+            <button type="submit" class="site-btn">Đăng ký</button>
+          </form>
+          <div class="footer__social">
+            <a href="contact.html" aria-label="Facebook">FB</a>
+            <a href="contact.html" aria-label="Instagram">IG</a>
+            <a href="blog.html" aria-label="YouTube">YT</a>
+            <a href="contact.html" aria-label="Zalo">ZL</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__copyright">
+        <p style="margin:0;">© 2026 <strong>An Nhiên Trà &amp; Đặc Sản</strong>. Gìn giữ hương vị thuần khiết Việt Nam.</p>
+        <img src="Images/brand/payment-methods.svg" alt="Phương thức thanh toán được hỗ trợ" style="height:30px;">
+      </div>
+    </div>
+  </footer>
+
+  <script src="Scripts/data.js"></script>
+  <script src="Scripts/cart.js"></script>
+  <script src="Scripts/main.js"></script>
+</body>
+</html>

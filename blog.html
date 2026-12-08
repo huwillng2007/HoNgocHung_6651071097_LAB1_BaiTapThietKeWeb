@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog văn hóa trà, công thức đồ uống thủ công và đặc sản địa phương tại An Nhiên.">
+  <title>Blog Trà Đạo &amp; Đặc Sản | An Nhiên</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <div class="humberger__menu__overlay"></div>
+  <aside class="humberger__menu__wrapper" aria-label="Menu di động">
+    <div class="mobile-drawer-head">
+      <a href="index.html"><img src="Images/brand/logo.svg" alt="An Nhiên" style="height:40px;"></a>
+      <button type="button" class="mobile-drawer-close" aria-label="Đóng menu">&times;</button>
+    </div>
+    <nav>
+      <ul class="mobile-menu-list">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="shop.html">Cửa hàng</a></li>
+        <li><a href="product-details.html">Chi tiết sản phẩm</a></li>
+        <li><a href="cart.html">Giỏ hàng (<span class="js-cart-count">0</span>)</a></li>
+        <li><a href="checkout.html">Thanh toán</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <header class="header">
+    <div class="header__top">
+      <div class="container header__top-inner">
+        <div class="header__top__left">
+          <ul>
+            <li>✉ xinchao@annhientra.vn</li>
+            <li>Miễn phí giao hàng toàn quốc đơn từ 500.000đ</li>
+          </ul>
+        </div>
+        <div class="header__top__right">
+          <button type="button" class="sound-toggle-btn js-ambient-toggle"><span>🎵</span><span class="js-ambient-label">Nhạc nền: Tắt</span></button>
+          <a href="checkout.html" style="font-weight:600;">Tra cứu đơn</a>
+        </div>
+      </div>
+    </div>
+    <div class="container header__main">
+      <a class="header__logo" href="index.html"><img src="Images/brand/logo.svg" alt="An Nhiên Trà &amp; Đặc Sản"></a>
+      <nav class="header__menu">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="shop.html">Cửa hàng</a></li>
+          <li>
+            <a href="product-details.html">Trang khác ▾</a>
+            <ul class="header__menu__dropdown">
+              <li><a href="product-details.html">Chi tiết sản phẩm</a></li>
+              <li><a href="cart.html">Giỏ hàng</a></li>
+              <li><a href="checkout.html">Thanh toán</a></li>
+              <li><a href="blog-details.html">Chi tiết bài viết</a></li>
+            </ul>
+          </li>
+          <li class="active"><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <div class="header__cart">
+        <ul>
+          <li><a href="shop.html">♥ <span class="cart-badge js-wishlist-count">0</span></a></li>
+          <li><a href="cart.html">🛒 <span class="cart-badge js-cart-count">0</span></a></li>
+        </ul>
+        <div class="header__cart__price">Giỏ: <strong class="js-cart-total">0đ</strong></div>
+      </div>
+      <button type="button" class="humberger__open" aria-label="Mở menu">☰</button>
+    </div>
+  </header>
+
+  <section class="breadcrumb-section" style="background-image:url('Images/banners/breadcrumb-bg.jpg');">
+    <div class="container breadcrumb__text">
+      <h2>Tạp Chí Trà &amp; Đặc Sản</h2>
+      <div class="breadcrumb__option">
+        <a href="index.html">Trang chủ</a>
+        <span>›</span>
+        <span>Blog</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="spad">
+    <div class="container blog-layout">
+      <aside>
+        <div class="sidebar-box">
+          <h4>Tìm Kiếm Bài Viết</h4>
+          <input type="text" id="blog-search-input" placeholder="Nhập chủ đề trà, mật ong..." style="width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:6px; outline:none;">
+        </div>
+
+        <div class="sidebar-box">
+          <h4>Chuyên Mục</h4>
+          <ul class="sidebar-cat-list" id="blog-category-list"></ul>
+        </div>
+
+        <div class="sidebar-box">
+          <h4>Bài Viết Mới Nhất</h4>
+          <div class="mini-product-list" id="blog-recent-list"></div>
+        </div>
+      </aside>
+
+      <div>
+        <div class="blog-grid blog-grid--2" id="blog-list-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <img src="Images/brand/logo.svg" alt="An Nhiên">
+          <ul>
+            <li><strong>Địa chỉ:</strong> Số 28 Phố Tràng Tiền, Hoàn Kiếm, Hà Nội</li>
+            <li><strong>Hotline:</strong> 1900 6868 89</li>
+            <li><strong>Email:</strong> xinchao@annhientra.vn</li>
+          </ul>
+        </div>
+        <div class="footer__widget">
+          <h6>Liên Kết Nhanh</h6>
+          <div class="footer__links-cols">
+            <ul>
+              <li><a href="index.html">Trang chủ</a></li>
+              <li><a href="shop.html">Cửa hàng</a></li>
+              <li><a href="cart.html">Giỏ hàng</a></li>
+              <li><a href="checkout.html">Thanh toán</a></li>
+            </ul>
+            <ul>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="blog-details.html">Chi tiết bài viết</a></li>
+              <li><a href="contact.html">Liên hệ</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__widget">
+          <h6>Nhận Tin Ưu Đãi Mới</h6>
+          <form class="newsletter-form js-newsletter-form">
+            <input type="email" placeholder="Nhập email của bạn..." required>
+            <button type="submit" class="site-btn">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <p style="margin:0;">© 2026 <strong>An Nhiên Trà &amp; Đặc Sản</strong>.</p>
+        <img src="Images/brand/payment-methods.svg" alt="Phương thức thanh toán" style="height:30px;">
+      </div>
+    </div>
+  </footer>
+
+  <script src="Scripts/data.js"></script>
+  <script src="Scripts/cart.js"></script>
+  <script src="Scripts/main.js"></script>
+</body>
+</html>
